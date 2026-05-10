@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products — TAPAḰ Toko Sepatu Premium</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="products.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="main-header">
+    <nav>
+      <a href="index.html" class="logo">TAPA<span>Ḱ</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="nav-cta">Shop Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero-content">
+        <p class="section-label">Koleksi Kami</p>
+        <h1 class="section-title">Semua Produk</h1>
+        <p>Temukan sepatu impian Anda dari 500+ model pilihan kami</p>
+      </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products-section">
+      <div class="container">
+
+        <!-- FILTERS -->
+        <div class="filter-bar fade-in">
+          <div class="filter-tabs" id="filter-tabs">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="sneakers">Sneakers</button>
+            <button class="filter-btn" data-filter="formal">Formal</button>
+            <button class="filter-btn" data-filter="boots">Boots</button>
+            <button class="filter-btn" data-filter="sandal">Sandal</button>
+          </div>
+          <div class="sort-wrap">
+            <label for="sort-select">Urutkan:</label>
+            <select id="sort-select" class="sort-select">
+              <option value="popular">Terpopuler</option>
+              <option value="price-low">Harga Terendah</option>
+              <option value="price-high">Harga Tertinggi</option>
+              <option value="newest">Terbaru</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- ACTIVE FILTER INDICATOR -->
+        <div class="active-filter-info fade-in">
+          <span id="result-count">Menampilkan 12 produk</span>
+        </div>
+
+        <!-- PRODUCT GRID -->
+        <div class="products-grid" id="products-grid">
+
+          <!-- CARD 1 -->
+          <div class="prod-card fade-in" data-category="sneakers" data-price="849000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Classic Runner Pro" loading="lazy"/>
+              <span class="prod-badge sale">Sale</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Sneakers</span>
+              <h3 class="prod-name">Classic Runner Pro</h3>
+              <div class="prod-rating">★★★★★ <em>(142)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 849.000</span>
+                <span class="prod-old">Rp 1.099.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>39</span><span>40</span><span>41</span><span class="sold-out">42</span><span>43</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="prod-card fade-in fade-in-delay-1" data-category="formal" data-price="1249000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=600&q=80" alt="Oxford Elite" loading="lazy"/>
+              <span class="prod-badge new">New</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Formal</span>
+              <h3 class="prod-name">Oxford Elite</h3>
+              <div class="prod-rating">★★★★★ <em>(89)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 1.249.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>39</span><span>40</span><span>41</span><span>42</span><span>43</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="prod-card fade-in fade-in-delay-2" data-category="boots" data-price="1099000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://www.dsquared2.com/dw/image/v2/BJTL_PRD/on/demandware.static/-/Sites-dsquared2-master-catalog/default/dwfe5f7fac/images/ABM0106015012262124M.jpg?sw=1600&sh=2400&sm=fit&q=65" alt="Urban Chelsea Boot" loading="lazy"/>
+              <span class="prod-badge sale">Sale</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Boots</span>
+              <h3 class="prod-name">Urban Chelsea Boot</h3>
+              <div class="prod-rating">★★★★☆ <em>(67)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 1.099.000</span>
+                <span class="prod-old">Rp 1.350.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>40</span><span>41</span><span>42</span><span>43</span><span>44</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="prod-card fade-in" data-category="sandal" data-price="399000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&q=80" alt="Summer Slide" loading="lazy"/>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Sandal</span>
+              <h3 class="prod-name">Summer Slide</h3>
+              <div class="prod-rating">★★★★☆ <em>(201)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 399.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>37</span><span>38</span><span>39</span><span>40</span><span>41</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 5 -->
+          <div class="prod-card fade-in fade-in-delay-1" data-category="sneakers" data-price="1499000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80" alt="AirStep X Pro" loading="lazy"/>
+              <span class="prod-badge new">New</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Sneakers</span>
+              <h3 class="prod-name">AirStep X Pro</h3>
+              <div class="prod-rating">★★★★★ <em>(38)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 1.499.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>39</span><span>40</span><span>41</span><span>42</span><span>43</span><span>44</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 6 -->
+          <div class="prod-card fade-in fade-in-delay-2" data-category="formal" data-price="1699000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&q=80" alt="Derby Brogue Classic" loading="lazy"/>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Formal</span>
+              <h3 class="prod-name">Derby Brogue Classic</h3>
+              <div class="prod-rating">★★★★★ <em>(54)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 1.699.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>40</span><span>41</span><span>42</span><span>43</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 7 -->
+          <div class="prod-card fade-in" data-category="boots" data-price="1850000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="c:\Users\Lenovo\OneDrive\画像\spatu 3.jpg" alt="Ranger Leather Boot" loading="lazy"/>
+              <span class="prod-badge">Limited</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Boots</span>
+              <h3 class="prod-name">Ranger Leather Boot</h3>
+              <div class="prod-rating">★★★★★ <em>(29)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 1.850.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>41</span><span>42</span><span>43</span><span>44</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 8 -->
+          <div class="prod-card fade-in fade-in-delay-1" data-category="sneakers" data-price="699000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&q=80" alt="Canvas Low-Top" loading="lazy"/>
+              <span class="prod-badge sale">Sale</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Sneakers</span>
+              <h3 class="prod-name">Canvas Low-Top</h3>
+              <div class="prod-rating">★★★★☆ <em>(178)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 699.000</span>
+                <span class="prod-old">Rp 899.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>37</span><span>38</span><span>39</span><span>40</span><span>41</span><span>42</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 9 -->
+          <div class="prod-card fade-in fade-in-delay-2" data-category="sandal" data-price="549000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://www.crocs.co.id/media/catalog/product/cache/e703a33a1b013ba373ce1695c87686fe/0/3/03-CROCS-FFSSDCCRA-CCR2083922Y2-Ivory.jpg" alt="Mellow Unisex Slide - Bone" loading="lazy"/>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Sandal</span>
+              <h3 class="prod-name">Mellow Unisex Slide - Bone</h3>
+              <div class="prod-rating">★★★★★ <em>(93)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 549.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>37</span><span>38</span><span>39</span><span>40</span><span>41</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 10 -->
+          <div class="prod-card fade-in" data-category="formal" data-price="2100000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="c:\Users\Lenovo\Downloads\spatu 1.jpg" alt="Loafer Monk Strap" loading="lazy"/>
+              <span class="prod-badge">Premium</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Formal</span>
+              <h3 class="prod-name">Loafer Monk Strap</h3>
+              <div class="prod-rating">★★★★★ <em>(41)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 2.100.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>39</span><span>40</span><span>41</span><span>42</span><span>43</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 11 -->
+          <div class="prod-card fade-in fade-in-delay-1" data-category="sneakers" data-price="950000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=600&q=80" alt="FlameStep Limited" loading="lazy"/>
+              <span class="prod-badge new">New</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Sneakers</span>
+              <h3 class="prod-name">FlameStep Limited</h3>
+              <div class="prod-rating">★★★★★ <em>(22)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 950.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>39</span><span>40</span><span>41</span><span>42</span><span class="sold-out">43</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+          <!-- CARD 12 -->
+          <div class="prod-card fade-in fade-in-delay-2" data-category="boots" data-price="1350000">
+            <div class="prod-img">
+              <img class="prod-visual-img" src="c:\Users\Lenovo\OneDrive\画像\spatu 2.jpg" alt="Desert Chukka" loading="lazy"/>
+              <span class="prod-badge sale">Sale</span>
+              <div class="prod-actions">
+                <button class="wish-btn" title="Wishlist">♡</button>
+              </div>
+            </div>
+            <div class="prod-info">
+              <span class="prod-cat">Boots</span>
+              <h3 class="prod-name">Desert Chukka</h3>
+              <div class="prod-rating">★★★★☆ <em>(55)</em></div>
+              <div class="prod-price-row">
+                <span class="prod-price">Rp 1.350.000</span>
+                <span class="prod-old">Rp 1.650.000</span>
+              </div>
+              <div class="prod-sizes">
+                <span>40</span><span>41</span><span>42</span><span>43</span><span>44</span>
+              </div>
+              <button class="btn btn-primary prod-buy">Tambah ke Keranjang</button>
+            </div>
+          </div>
+
+        </div><!-- end products-grid -->
+      </div>
+    </section>
+
+    <!-- CART TOAST -->
+    <div class="cart-toast" id="cart-toast">
+      <span>✓</span> Produk ditambahkan ke keranjang!
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">TAPA<span>Ḱ</span></a>
+        <p>Toko sepatu premium dengan koleksi terlengkap dan kualitas terbaik untuk setiap langkah perjalanan Anda.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kategori</h4>
+        <ul>
+          <li><a href="products.html">Sneakers</a></li>
+          <li><a href="products.html">Formal</a></li>
+          <li><a href="products.html">Boots</a></li>
+          <li><a href="products.html">Sandal</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:hello@TAPAḰ.id">hello@TAPAḰ.id</a></li>
+          <li><a href="tel:+628001234567">0800-123-4567</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 TAPAḰ. Hak Cipta Dilindungi.</p>
+      <p>Dibuat dengan hati untuk pelanggan setia kami</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="products.js"></script>
+</body>
+</html>
